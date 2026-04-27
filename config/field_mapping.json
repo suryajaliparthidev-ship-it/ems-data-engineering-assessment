@@ -1,0 +1,23 @@
+{
+  "record_id": "record_id",
+  "submission_timestamp": "submission_timestamp",
+  "incident_number": "incident_number",
+  "patient_id": "patient_id",
+  "agency_code": "agency_code",
+  "agency_name": "agency_name",
+  "unit_id": "unit_id",
+  "unit_type": "unit_type",
+  "dispatch_timestamp": "dispatch_timestamp",
+  "scene_arrival_timestamp": "scene_arrival_timestamp",
+  "transport_timestamp": "transport_timestamp",
+  "incident_city": "incident_city",
+  "incident_state": "incident_state",
+  "zip_code": "zip_code",
+  "response_priority": "response_priority",
+  "complaint_code": "complaint_code",
+  "disposition_code": "disposition_code",
+  "mileage": "mileage",
+  "patient_age": "patient_age",
+  "patient_gender": "patient_gender",
+  "payer_type": "payer_type"
+}

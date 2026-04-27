@@ -1,0 +1,10 @@
+{
+  "environment": "dev",
+  "source_csv_path": "data/sample_ems_records.csv",
+  "database_path": "data/ems_warehouse.db",
+  "schema_sql_path": "sql/sqlite_bootstrap.sql",
+  "batch_size": 3,
+  "load_mode": "full",
+  "reject_limit": 1000,
+  "log_path": "logs/etl_run.log"
+}
